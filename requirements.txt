@@ -5,3 +5,4 @@ numba>=0.56.4,<0.57
 vectorbt>=0.26.0,<0.29
 backtrader>=1.9.78.123
 urllib3<2
+lxml>=5.0.0

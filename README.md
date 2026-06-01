@@ -66,3 +66,60 @@ earnings_growth_yoy > 0.15
 ```
 
 Фундаментальные данные у разных эмитентов могут быть неполными. Если `yfinance` не возвращает прибыль, приложение пробует выручку; если данных недостаточно, фундаментальный фильтр не проходит.
+
+## Простой скринер S&P 500
+
+Отдельный простой скрипт проходит по компаниям S&P 500 и последовательно фильтрует:
+
+```text
+RSI < 35
+Close > MA200
+earnings growth > 15%
+```
+
+Запуск:
+
+```bash
+python sp500_simple_screener.py
+```
+
+Скрипт также показывает, сколько компаний осталось после каждого этапа:
+
+```text
+S&P 500 companies
+After RSI
+After MA
+After earnings growth
+```
+
+Пороговые значения можно менять:
+
+```bash
+python sp500_simple_screener.py --rsi 35 --growth 0.20
+```
+
+Более мягкий фильтр по MA200, если цена может быть немного ниже средней:
+
+```bash
+python sp500_simple_screener.py --ma-buffer 0.95
+```
+
+Режим глубокого отката:
+
+```bash
+python sp500_simple_screener.py --mode deep-discount
+```
+
+В нем по умолчанию используются:
+
+```text
+RSI < 30
+Close > MA200 * 0.90
+earnings growth > 15%
+```
+
+Если нужен более короткий трендовый фильтр:
+
+```bash
+python sp500_simple_screener.py --ma-days 50
+```
