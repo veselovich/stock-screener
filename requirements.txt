@@ -1,0 +1,7 @@
+yfinance>=0.2.61
+pandas>=2.2.0
+numpy>=1.23.5,<1.24
+numba>=0.56.4,<0.57
+vectorbt>=0.26.0,<0.29
+backtrader>=1.9.78.123
+urllib3<2

@@ -1,0 +1,12 @@
+{
+  "tickers": ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN"],
+  "period": "2y",
+  "interval": "1d",
+  "daily_run_time": "18:30",
+  "output_dir": "output",
+  "filters": {
+    "rsi_max": 30,
+    "price_above_ma_days": 200,
+    "earnings_growth_min": 0.15
+  }
+}

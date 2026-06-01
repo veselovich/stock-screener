@@ -1,0 +1,10 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "include": [
+    "screener.py"
+  ],
+  "extraPaths": [
+    ".venv/lib/python3.9/site-packages"
+  ]
+}
